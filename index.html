@@ -12,14 +12,14 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 62'%3E%3Crect x='8' y='4' width='5' height='52' rx='2.5' fill='%231F6F5C'/%3E%3Cpath d='M13 6 L42 15 L13 25 Z' fill='%23F2A541'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Figtree:wght@300..700&family=Instrument+Serif:ital@1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Shrikhand&family=DM+Mono:wght@400;500&display=swap">
 <style>
 :root{
   /* layout idea: one dark course at night. Thin uppercase headings with an italic serif second line, small text on an offset column, hairlines instead of boxes, pictures set edge to edge */
   color-scheme:dark;
-  --display:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
-  --body:Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --serif:"Instrument Serif","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --display:Bungee,"Arial Black",system-ui,sans-serif;
+  --body:"DM Mono",ui-monospace,"Cascadia Mono",Menlo,monospace;
+  --serif:Shrikhand,"Arial Black",system-ui,sans-serif;
   --night:#0A1713; --film-ink:#06110E; --tile:#10231D; --chalk:#FBF7EE; --chalk-2:#A9B6AE; --ink:#12241E; --orange:#F2A541;
   --rule:rgba(251,247,238,.16);
   --edge:clamp(22px,6.5vw,96px);
@@ -48,8 +48,8 @@ svg text{font-family:var(--display)}
 :focus-visible{outline:1px solid var(--orange);outline-offset:4px}
 
 /* ---------- type ---------- */
-.know h2,.count__head{font-family:var(--display);font-size:clamp(2rem,3.9vw,3.5rem);font-weight:200;line-height:1.02;letter-spacing:-.01em;text-transform:uppercase;text-wrap:balance}
-.count__head em,.film__title em{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.1em;letter-spacing:0}
+.know h2,.count__head{font-family:var(--display);font-size:clamp(1.75rem,3.3vw,3rem);font-weight:400;line-height:1.05;letter-spacing:0;text-transform:uppercase;text-wrap:balance}
+.count__head em,.film__title em{display:block;font-family:var(--serif);font-style:normal;font-weight:400;font-size:1.05em;letter-spacing:0;text-transform:none;color:var(--orange)}
 .lede{font-size:1.0625rem;font-weight:300;line-height:1.38;letter-spacing:.012em;color:rgba(251,247,238,.88);max-width:32ch}
 .fine{font-size:.8125rem;line-height:1.5;color:var(--chalk-2)}
 .eyebrow,.hole__no,.hole__meta,.mini h3,.steps .n,.count span,.stats span,.foot__grid b,.film__note,.film__slate,.rail-count,.offer b,.rules__body h4{
@@ -80,7 +80,7 @@ svg text{font-family:var(--display)}
 .nav__links{display:flex;gap:clamp(16px,2.2vw,32px)}
 .nav__links a,.nav__cta{display:inline-flex;align-items:center;min-height:44px;font-size:.8125rem;letter-spacing:.015em;color:inherit;text-decoration:none;opacity:.82;transition:opacity var(--t-ui)}
 .nav__links a:hover,.nav__cta:hover{opacity:1}
-.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:.8125rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;color:inherit}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:.8125rem;font-weight:400;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:inherit}
 .logo svg{width:13px;height:18px}
 .logo{white-space:nowrap}
 @media (max-width:480px){.nav .logo{font-size:.6875rem;letter-spacing:.14em}}
@@ -106,7 +106,7 @@ svg text{font-family:var(--display)}
 .plate.is-flat[data-video] .plate__stage{display:block}
 .plate.is-flat[data-video]::after{display:none}
 /* the wordmark: crisp page type over the footage */
-.mark{display:flex;flex-wrap:wrap;align-items:center;row-gap:.12em;margin:0 0 28px;font-family:var(--display);font-weight:200;font-size:clamp(2.6rem,5.4vw,5rem);line-height:1;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;color:var(--chalk)}
+.mark{display:flex;flex-wrap:wrap;align-items:center;row-gap:.12em;margin:0 0 28px;font-family:var(--display);font-weight:400;font-size:clamp(2.2rem,4.6vw,4.25rem);line-height:1;letter-spacing:.02em;text-transform:uppercase;white-space:nowrap;color:var(--chalk)}
 .mark span{display:inline-block;flex:none}
 .mark__gap{width:.32em}
 .mark{width:max-content;max-width:calc(100vw - 2 * var(--edge))}
@@ -129,7 +129,7 @@ svg text{font-family:var(--display)}
 .plate[data-tone="light"] .film__copy{text-shadow:none}
 .film__copy .eyebrow{margin-bottom:18px;color:inherit;opacity:.72}
 .film__copy .film__link{color:inherit}
-.film__title{font-family:var(--display);font-size:clamp(2rem,3.6vw,3.25rem);font-weight:200;line-height:1;letter-spacing:-.012em;text-transform:uppercase}
+.film__title{font-family:var(--display);font-size:clamp(1.75rem,3.1vw,2.75rem);font-weight:400;line-height:1.05;letter-spacing:0;text-transform:uppercase}
 .film__title span{display:block}
 .film__text{margin-top:24px;max-width:24rem;font-size:1.0625rem;font-weight:300;line-height:1.36;letter-spacing:.012em;opacity:.94}
 .film__links{display:flex;flex-direction:column;align-items:flex-start;margin-top:14px}
@@ -244,7 +244,7 @@ svg text{font-family:var(--display)}
 .ace b{display:block;font-family:var(--display);font-size:1.125rem;font-weight:400}
 .ace span{font-size:.8125rem;color:var(--chalk-2)}
 .ace--you{background:transparent;outline:1px solid var(--rule);outline-offset:-1px}
-.ace--you .ace__art{background:transparent;font-family:var(--serif);font-style:italic;font-size:6rem;color:var(--chalk-2)}
+.ace--you .ace__art{background:transparent;font-family:var(--serif);font-style:normal;font-size:6rem;color:var(--chalk-2)}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(24px,3vw,56px);margin-top:clamp(56px,7vw,104px)}
 @media (max-width:760px){.steps{grid-template-columns:1fr}}
 .steps li{padding-top:24px;border-top:1px solid var(--rule)}
